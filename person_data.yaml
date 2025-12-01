@@ -1,0 +1,6 @@
+path: data  # Basisverzeichnis
+train: frames
+val: frames
+
+nc: 1
+names: ['person']

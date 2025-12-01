@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Daten & Ergebnisse
+data/
+runs/
+results/
+*.zip
+*.mp4
+*.avi
+
+# Sonstiges
+.DS_Store
